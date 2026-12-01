@@ -549,8 +549,12 @@ export class AddonLoader {
 
   /** Find, check and activate everything. Never throws. */
   async start() {
-    if (this.started) return this.list();
+    if (this.started) return this.whenStarted ? this.whenStarted.then(() => this.list()) : this.list();
     this.started = true;
+    // FX.677: `whenStarted` resolves when this start is over, so a second caller (the account mount, app-addons-account-mount.js) waits for
+    // discover() and the activations instead of seeing an empty list and activating the same add-on a second time
+    let done; this.whenStarted = new Promise((r) => { done = r; });
+    try {
     await this.discover();
     // PERF.52: fetch every ready bundled add-on's entry module at once; activation below stays serial and in the same order
     // (an import() of an already-requested URL resolves from the same module record, so nothing runs twice).
@@ -562,6 +566,7 @@ export class AddonLoader {
     for (const e of this.entries.values()) if (e.state === 'ready') await this.activate(e);
     this.changed();
     this.mountSettings();
+    } finally { done(); }
     return this.list();
   }
 

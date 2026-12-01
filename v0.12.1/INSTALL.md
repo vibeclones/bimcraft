@@ -1,4 +1,4 @@
-# Install BimCraft 0.12 (browser edition)
+# Install BimCraft 0.12.1 (browser edition)
 
 BimCraft runs in your web browser. This folder is the whole app: plain files, nothing to build and nothing to install
 on the computer that serves it. You need a web server, any web server, because browsers only run apps like this
@@ -10,20 +10,20 @@ Your files stay on your computer: nothing is uploaded, and the app never contact
 
 Pick one:
 
-- **Download the zip** `bimcraft-browser-edition-v0.12.0.zip` from the releases page: https://github.com/getcadcraft/bimcraft/releases/tag/bimcraft-v0.12.0
+- **Download the zip** `bimcraft-browser-edition-v0.12.1.zip` from the releases page: https://github.com/getcadcraft/bimcraft/releases/tag/bimcraft-v0.12.1
   Check it if you like: the SHA-256 checksum is listed next to the download.
 - **Or build it from the source** (Node.js 20.19 or newer and PHP 8.1 or newer; the libraries are downloaded by exact
   version and checked):
 
   ```sh
-  git clone --branch v0.12.0 https://github.com/getcadcraft/bimcraft.git
+  git clone --branch v0.12.1 https://github.com/getcadcraft/bimcraft.git
   cd bimcraft
-  node devshell/edition.mjs --version 0.12     # → dist/bimcraft-browser-edition-v0.12.0/
+  node devshell/edition.mjs --version 0.12.1     # → dist/bimcraft-browser-edition-v0.12.1/
   ```
 
 ## 2. Put it on a web server
 
-Unzip it, then copy the folder `bimcraft-browser-edition-v0.12.0` anywhere your web server serves files from. Its own folder, a subfolder, or
+Unzip it, then copy the folder `bimcraft-browser-edition-v0.12.1` anywhere your web server serves files from. Its own folder, a subfolder, or
 the top of a site: all work, for example `https://example.com/tools/bimcraft/`.
 
 No web server yet? Any of these serves the folder you are in on your own computer. Run one inside the unzipped folder:

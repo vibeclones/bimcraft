@@ -1,10 +1,10 @@
-# BimCraft 0.12: browser edition
+# BimCraft 0.12.1: browser edition
 
 Open the model. Check it. Change it.
 
 BimCraft is the BIM review & editing app in the CadCraft family. This folder is the whole app as plain files: put it on any web server and open it in your browser. Your files stay on your computer: nothing is uploaded, and the app never contacts getcadcraft.com.
 
-1. **Get it:** the zip `bimcraft-browser-edition-v0.12.0.zip` from https://github.com/getcadcraft/bimcraft/releases, or build this folder from a clone of https://github.com/getcadcraft/bimcraft (`node devshell/edition.mjs`, see BUILDING.md there).
+1. **Get it:** the zip `bimcraft-browser-edition-v0.12.1.zip` from https://github.com/getcadcraft/bimcraft/releases, or build this folder from a clone of https://github.com/getcadcraft/bimcraft (`node devshell/edition.mjs`, see BUILDING.md there).
 2. **Put it on a web server:** any folder of any web server. On your own computer, run `python3 -m http.server 8000` (or `php -S localhost:8000`, or `npx serve .`) inside this folder.
 3. **Open it:** the folder's address in your browser, for example http://localhost:8000/. Press F1 for help.
 

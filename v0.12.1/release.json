@@ -4,15 +4,15 @@
     "app": "bimcraft",
     "name": "BimCraft",
     "edition": "browser",
-    "release": "0.12",
-    "semver": "0.12.0",
-    "tag": "bimcraft-v0.12.0",
-    "zip": "bimcraft-browser-edition-v0.12.0.zip",
-    "packed_at": "2026-11-30T03:46:45Z",
+    "release": "0.12.1",
+    "semver": "0.12.1",
+    "tag": "bimcraft-v0.12.1",
+    "zip": "bimcraft-browser-edition-v0.12.1.zip",
+    "packed_at": "2026-11-30T15:39:27Z",
     "from": {
-        "build": "0.12",
-        "released_at": "2026-11-29 09:19 UTC",
-        "git": "9bf52e78f (dev had uncommitted changes)"
+        "build": "0.12.1",
+        "released_at": "2026-11-30 15:28 UTC",
+        "git": "bfd3f4629 (dev had uncommitted changes)"
     },
     "license": "Apache-2.0",
     "libs": {
@@ -47,6 +47,6 @@
         "Library URLs written as /assets/vendor/<lib>/current/ are pinned to the versions listed in release.json."
     ],
     "files": 6429,
-    "bytes_before_this_file": 503503006,
+    "bytes_before_this_file": 503517552,
     "notes": ""
 }
